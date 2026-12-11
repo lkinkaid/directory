@@ -98,4 +98,4 @@ You will be part of a global team that champions your growth and career ambition
 
 As an Equal Opportunity Employer, we believe in your potential and are here to help you achieve it. All your information will be kept confidential according to EEO guidelines.Â
 
-Please mention the word **ALTRUISTICALLY** and tag RNDAuMTI0LjIyNy45Nw== when applying to show you read the job post completely (#RNDAuMTI0LjIyNy45Nw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.
+Please mention the word **ALTRUISTICALLY** and tag RNTIuMTU0LjIwLjYz when applying to show you read the job post completely (#RNTIuMTU0LjIwLjYz). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.
